@@ -29,7 +29,7 @@ Both of these commands make a request to carry out the specific action. The comp
 
 After the servers have started, their activity is “started”. In order to prepare them for operation, they need to be initialized. For this, run
 
-   tcs request executor initialize
+    tcs request executor initialize
 
 This will move mechanisms and prepare the telescope for operations.
 
