@@ -186,25 +186,24 @@ For example, to set the window to the central 1024 × 1024 pixels, use:
 
     tcs request instrument setwindow 1kx1k
 
-\subsection{Exposing}
+### Exposing
 
-\begin{quote}
-\verb|tcs request instrument expose| \var{type} \var{time}
+To take an exposure, use:
+
+    tcs request instrument expose TYPE TIME ...
 \end{quote}
-The \var{type} parameter must be one of \verb|object|, \verb|flat|, \verb|bias|, or \verb|dark|. The \var{time} parameter is the exposure time in seconds. 
 
-The images are written to \verb|/usr/local/var/tcs/latest/instrument/images| on the computer that runs the detector servers.
+The TYPE parameter must be one of `object`, `bias`, `dark`, `flat`,`focus`, or `focuswitness`. If there is only one TIME it applies to all detectors. Otherwise, the number of TIME parameters must be equal to the number of channels.
 
-Example:
+When taken this way, the FITS images are written to `/usr/local/var/tcs/latest/instrument/images` on the computer that runs the detector servers.
 
-\begin{quote}
-\verb|tcs request instrument expose object 10|
-\end{quote}
-Take a 10 second object expose.
-\begin{quote}
-\verb|tcs request instrument expose dark 60|
-\end{quote}
-Take a 60 second dark expose.
+For example, to take a 10 second object expose, use:
+
+    tcs request instrument expose object 10
+
+and to take a 60 second dark exposure, use:
+
+    tcs request instrument expose dark 60
 
 \subsection{Estimating the FWHM}
 
