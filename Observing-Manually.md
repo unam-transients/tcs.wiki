@@ -57,13 +57,13 @@ After the telescope has been opened, you can issue commands to carry out common 
 
 To move to a fixed position, run
 
-    tcs request telescope move coordinate0 coordinate1 system
+    tcs request telescope move COORDINATE0 COORDINATE1 SYSTEM
 
-The system parameter can be `equatorial` or `horizontal` or be omitted (in which case it defaults to `equatorial`). 
+The SYSTEM parameter can be `equatorial` or `horizontal` or be omitted (in which case it defaults to `equatorial`). 
 
-In the equatorial system, the first coordinate is hour angle and the second is declination. 
+In the equatorial system, the COORDINATE0 parameter is hour angle and the COORDINATE1 parameter is declination. 
 
-In the horizontal system, the first coordinate is azimuth (measured from north towards the east) and the second is zenith distance. See below for the representation of angles.
+In the horizontal system, the COORDINATE0 parameter is azimuth (measured from north towards the east) and the COORDINATE1 parameter is zenith distance. See below for the representation of angles.
 
 For example, to move to an HA of +3 hours and declination of +0 degrees, use:
 
@@ -83,9 +83,9 @@ To move to the zenith, use:
 
 To track equatorial coordinates, use
 
-    tcs request telescope track alpha delta equinox}
+    tcs request telescope track ALPHA DELTA EQUINOX
 
-The alpha, delta, and equinox parameters are the right ascension, declination, and equinox of the position. The equinox is assumed to be Julian. See below for the representation of angles.
+The ALPHA, DELTA, and EQUINOX parameters are the right ascension, declination, and equinox of the position. The EQUINOX parameters is assumed to be Julian. See below for the representation of angles.
 
 For example, to track the position 03:11:13.45 +56:22:54.3 J2000, use:
 
@@ -97,9 +97,9 @@ When you request that the telescope tracks topocentric coordinates, you specify 
 
 To track topocentric coordinates, use
 
-    tcs request telescope tracktopocentric ha delta
+    tcs request telescope tracktopocentric HA DELTA
 
-The ha, delta, and equinox parameters are the hour angle and declination of the position. See below for the representation of angles.
+The HA and DELTA, and equinox parameters are the hour angle and declination of the position. See below for the representation of angles.
 
 For example, to track the position that currently has an hour angle of +3 hours and a declination of +45 degrees, use:
 
@@ -109,9 +109,9 @@ For example, to track the position that currently has an hour angle of +3 hours 
 
 To track a catalog object, use
 
-    tcs request telescope trackcatalogobject catalog number
+    tcs request telescope trackcatalogobject CATALOG NUMBER
 
-The catalog parameter can be:
+The CATALOG parameter can be:
 
  - `bs` -- the Bright Star Catalog
  - `hip` -- the Hipparcos Catalog
@@ -120,7 +120,7 @@ The catalog parameter can be:
  - `m` -- the Messier Catalog
  - `ngc` -- the NGC Catalog
 
-The number parameter is the number of the object in the catalog.
+The NUMBER parameter is the number of the object in the catalog.
 
 For example, to track M82, use:
 
@@ -130,9 +130,9 @@ For example, to track M82, use:
 
 To offset the telescope from the current position, run
 
-    tcs request telescope offset eastoffset northoffset
+    tcs request telescope offset EASTOFFSET NORTHOFFSET
 
-The eastoffset and northoffset parameters are the offsets to the east and north. Offsets are absolute from the last position to which the telescope was requested to move or track. See below for the representation of angles.
+The EASTOFFSET and NORTHOFFSET parameters are the offsets to the east and north. Offsets are absolute from the last position to which the telescope was requested to move or track. See below for the representation of angles.
 
 For example, to offset the telescope 2 arcmin to the east and 3 arcmin to the south:
 
@@ -154,9 +154,9 @@ The way in which this is intended to be used is that you start tracking an objec
 
 To change the filter use:
 
-   tcs request instrument movefilterwheel filter ...
+   tcs request instrument movefilterwheel FILTER ...
 
-The number of filter parameters must be equal to the number of channels. Each filter parameter must be filter name (e.g., g, r, i, z, or y) or a slot specifier.
+The number of FILTER parameters must be equal to the number of channels. Each FILTER parameter must be filter name (e.g., g, r, i, z, or y) or a slot specifier.
 
 For example, to move the filter wheel to the _r_ filter, use:
 
