@@ -226,6 +226,31 @@ To estimate the FWHM of the objects in the last image, use:
 
 The results are shown in the web interface.
 
+## Angles
+
+A value representing an angle may be written as:
+
+- a decimal number (and interpreted as _radians_ not _degrees_);
+- a sexagesimal number with colons as separators and no white space;
+- a decimal number with a unit suffix (with no intermediate white space):
+  - `r` for radians;
+  - `h` for hours;
+  - `m` for minutes;
+  - `s` for seconds;
+  - `ad` or “d” for degrees;
+  - `am` for arcminutes; and
+  - `as` for arcseconds.
+
+For hour angles and right ascensions, sexagesimal notation indicates hours, minutes, and seconds. For all other angles, including offsets, it indicates degrees, arcminutes, and arcseconds.
+
+- `-22.5` means -22.5 _radians:
+- `-22.5d` means -22.5 _degrees_
+- `-01:30:00` means -1.5 hours or -1.5 degrees, depending on the context
+- `0.5r` means 0.5 radians
+- `-1.5h` means -1.5 hours
+- `5am` means 5 arcminutes
+- `+20as` means 20 arcseconds
+
 ## Waiting
 
 The requests above are asynchronous. That is, the commands return almost instantly even if the requested action takes significant time.
