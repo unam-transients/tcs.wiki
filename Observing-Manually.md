@@ -205,12 +205,14 @@ and to take a 60 second dark exposure, use:
 
     tcs request instrument expose dark 60
 
-\subsection{Estimating the FWHM}
+### Estimating the FWHM
 
-\begin{quote}
-\verb|tcs request instrument analyze fwhm|
-\end{quote}
-Estimate the FWHM of the objects in the last image.
+To estimate the FWHM of the objects in the last image, use:
+
+    tcs request instrument analyze fwhm
+
+
+The results are shown in the web interface.
 
 \section{Secondary Commands}
 
