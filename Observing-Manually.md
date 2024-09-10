@@ -15,7 +15,7 @@ If more detail is required, you can print all of the status of a given server us
 
 Note that angles are uniformly given in radians.
 
-## Starting
+## Starting and Initializing
 
 To restart the servers on the Linux computers, run
 
@@ -26,8 +26,6 @@ To reboot the Linux computers (and restart the servers when the computers come b
     tcs reboot
 
 Both of these commands make a request to carry out the specific action. The computers will act on that request up to 1 minute later.
-
-## Initializing
 
 After the servers have started, their activity is “started”. In order to prepare them for operation, they need to be initialized. For this, run
 
