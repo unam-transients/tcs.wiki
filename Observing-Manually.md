@@ -162,33 +162,29 @@ For example, to move the filter wheel to the _r_ filter, use:
 
     tcs request instrument movefilterwheel r
 
-\subsection{Changing Binning}
+### Changing Binning
 
-\begin{quote}
-\verb|tcs request instrument setbinning| \var{binning}
-\end{quote}
-The \var{binning} parameter must be a positive integer.
+To changing the detector binning, use:
 
-Example:
+    tcs request instrument setbinning BINNING ...
 
-\begin{quote}
-\verb|tcs request instrument setbinning 2|
-\end{quote}
-Set the binning to $2\times2$.
+If there is only one BINNING it applies to all detectors. Otherwise, the number of BINNING parameters must be equal to the number of channels. Each BINNING parameter must be a positive integer.
 
-\subsection{Changing the Window}
+For example, to set the binning to 2 × 2.
 
-\begin{quote}
-\verb|tcs request instrument setwindow| \var{window}
-\end{quote}
-The \var{window} parameter must be one of \verb|1kx1k|, \verb|2kx2k|, or \verb|4kx4k|.
+    tcs request instrument setbinning 2
 
-Example:
+### Changing the Window
 
-\begin{quote}
-\verb|tcs request instrument setwindow 1kx1k|
-\end{quote}
-Set the window to the central $1024 \times 1024$ pixels.
+To changing the detector window, use:
+
+    tcs request instrument setwindow WINDOW ...
+
+If there is only one WINDOW it applies to all detectors. Otherwise, the number of WINDOW parameters must be equal to the number of channels. Each WINDOW parameter must be the name of a valid window. The names of the windows are written to the log (and so are visible in the web interface) when the detector server starts.
+
+For example, to set the window to the central 1024 × 1024 pixels, use:
+
+    tcs request instrument setwindow 1kx1k
 
 \subsection{Exposing}
 
