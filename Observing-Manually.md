@@ -138,6 +138,18 @@ For example, to offset the telescope 2 arcmin to the east and 3 arcmin to the so
 
     tcs request telescope offset 2am -3am
 
+### Moving the Secondary
+
+To move the secondary, use:
+
+    tcs request secondary move POSITION
+
+The POSITION parameter is a non-negative integer. Its interpretation in physical units depends on the telescope.
+
+For example, to move the secondary to position 25000, use:
+
+    tcs request secondary move 25000
+
 ### Correcting
 
 To correct the current pointing model, run
@@ -214,74 +226,52 @@ To estimate the FWHM of the objects in the last image, use:
 
 The results are shown in the web interface.
 
-\section{Secondary Commands}
-
-\subsection{Moving the Secondary}
-
-\begin{quote}
-\verb|tcs request secondary move| \var{position}
-\end{quote}
-The \var{position} parameter is a non-negative integer and specifies the requested position in microns.
-
-Example:
-
-\begin{quote}
-\verb|tcs request secondary move 25000|
-\end{quote}
-Move to 25.000 mm.
-
-\section{Waiting}
+## Waiting
 
 The requests above are asynchronous. That is, the commands return almost instantly even if the requested action takes significant time.
 
 If you wish to wait for an action to be completed, run
-\begin{quote}
-\verb|tcs wait| \var{server}
-\end{quote}
 
-Example:
+    tcs wait SERVER
 
-\begin{quote}
-\verb|tcs request instrument expose 10; tcs wait instrument|
-\end{quote}
-Start a 10 second exposure and then wait for it to finish.
+For example, to start a 10 second exposure and then wait for it to finish, use:
 
-\section{Example Session}
+    tcs request instrument expose 10; tcs wait instrument|
+
+## Example Session
 
 In this example session, the implicit or explicit waits have been omitted.
 
-\begin{verbatim}
-tcs restart
+    tcs restart
 
-tcs request executor initialize
+    tcs request executor initialize
 
-tcs request executor open
+    tcs request executor open
 
-tcs request telescope move 90d 45d horizontal
-tcs request instrument movefilterwheel r
-tcs request instrument setwindow 4kx4k
-tcs request instrument expose flat 10
-tcs request instrument expose flat 10
-tcs request instrument expose flat 10
+    tcs request telescope move 90d 45d horizontal
+    tcs request instrument movefilterwheel r
+    tcs request instrument setwindow 4kx4k
+    tcs request instrument expose flat 10
+    tcs request instrument expose flat 10
+    tcs request instrument expose flat 10
 
-tcs request telescope trackcatalogobject m 82
-tcs request instrument movefilterwheel r
-tcs request instrument expose object 60
-tcs request telescope offset +1am -1am
-tcs request instrument expose object 60
-tcs request telescope correct
+    tcs request telescope trackcatalogobject m 82
+    tcs request instrument movefilterwheel r
+    tcs request instrument expose object 60
+    tcs request telescope offset +1am -1am
+    tcs request instrument expose object 60
+    tcs request telescope correct
 
-tcs request telescope trackcatalogobject hip 10345
-tcs request instrument movefilterwheel i
-tcs request instrument setwindow 1kx1k
-tcs request instrument expose object 10
-tcs request instrument analyze fwhm
-tcs request secondary move 25100
-tcs request instrument expose object 10
-tcs request instrument analyze fwhm
+    tcs request telescope trackcatalogobject hip 10345
+    tcs request instrument movefilterwheel i
+    tcs request instrument setwindow 1kx1k
+    tcs request instrument expose object 10
+    tcs request instrument analyze fwhm
+    tcs request secondary move 25100
+    tcs request instrument expose object 10
+    tcs request instrument analyze fwhm
 
-tcs request executor close
-\end{verbatim}
+    tcs request executor close
 
 
 
