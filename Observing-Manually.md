@@ -8,7 +8,7 @@ You can use the command-line interface on any of the TCS Linux computers (e.g., 
 
 Even when using the command-line interface, we recommend monitoring TCS using the web interface. 
 
-If more detail is required, you can print all of the status of a given server using `tcs request` _server_ `status`. For example,
+If more detail is required, you can print all of the status of a given server using `tcs request SERVER status`. For example,
 
     tcs request C0 status
     tcs request target status
