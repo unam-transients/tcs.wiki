@@ -33,13 +33,11 @@ After the servers have started, their activity is “started”. In order to pre
 
 This will move mechanisms and prepare the telescope for operations.
 
-## Opening
+## Opening and Closing
 
 To open the telescope for observing, run
 
     tcs request executor open
-
-## Closing
 
 To close the telescope after observing, run
 
