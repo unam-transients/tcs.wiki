@@ -126,46 +126,41 @@ For example, to track M82, use:
 
     tcs request telescope trackcatalogobject m 82
 
-\subsection{Offsetting}
+### Offsetting
 
 To offset the telescope from the current position, run
-\begin{quote}
-\verb|tcs request telescope offset| \var{eastoffset} \var{northoffset}
-\end{quote}
-The \var{eastoffset} and \var{northoffset} parameters are the offsets to the east and north. Offsets are absolute from the last position to which the telescope was requested to move or track. See \S\ref{section:angles} for the representation of angles.
 
-Example:
+    tcs request telescope offset eastoffset northoffset
 
-\begin{quote}
-\verb|tcs request telescope offset 2am -3am|
-\end{quote}
-Offset the telescope 2 arcmin to the east and 3 arcmin to the south.
+The eastoffset and northoffset parameters are the offsets to the east and north. Offsets are absolute from the last position to which the telescope was requested to move or track. See below for the representation of angles.
 
-\subsection{Correcting}
+For example, to offset the telescope 2 arcmin to the east and 3 arcmin to the south:
+
+    tcs request telescope offset 2am -3am
+
+### Correcting
 
 To correct the current pointing model, run
-\begin{quote}
-\verb|tcs request telescope correct|
-\end{quote}
+
+    tcs request telescope correct
+
 This instructs the mount that the instrument is now pointed at the last coordinates the telescope was requested to track and to adjust the pointing model appropriately.
 
 The way in which this is intended to be used is that you start tracking an object, then take images and center it by offsetting. Once the object is centered, you can correct the pointing model.
 
-\section{Instrument Commands}
+## Instrument Commands
 
-\subsection{Changing Filters}
+### Changing Filters
 
-\begin{quote}
-\verb|tcs request instrument movefilterwheel| \var{filter}
-\end{quote}
-The \var{filter} parameter must be a slot number (0 to 4) or a filter name (\verb|g|, \verb|r|, \verb|i|, \verb|z|, \verb|y|).
+To change the filter use:
 
-Example:
+   tcs request instrument movefilterwheel filter ...
 
-\begin{quote}
-\verb|tcs request instrument movefilterwheel r| 
-\end{quote}
-Move the filter wheel to the $r$ filter.
+The number of filter parameters must be equal to the number of channels. Each filter parameter must be filter name (e.g., g, r, i, z, or y) or a slot specifier.
+
+For example, to move the filter wheel to the _r_ filter, use:
+
+    tcs request instrument movefilterwheel r
 
 \subsection{Changing Binning}
 
