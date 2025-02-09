@@ -23,5 +23,6 @@ It can sometimes be necessary to create or modify an alert manually. The most co
 # Values
 
 - Values do not need to be quoted.
+- Values of times should be given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) combined format (e.g., 2025-02-08T11:31:40.345 or 2025-02-08 11:31:40.345).
 - Values of α and δ can be given in sexagesimal (e.g., 11:24:35.2) or as decimal degrees *with a d suffix* (e.g., 102.2375d)
 - Values of uncertainty can be given as a decimal number followed by a d suffix for degrees (e.g., 3.4d), an am suffix for arcminutes (eg., 3am), or an as suffix for arc seconds (e.g., 1.8as).
