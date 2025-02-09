@@ -1,0 +1,27 @@
+It can sometimes be necessary to create or modify an alert manually. The most convenient way to do this is from the alerts page on the TCS web site.
+
+# Actions
+
+## Enabling or Disabling Alerts
+
+- Select the alert by pressing the radio button to the left of its name.
+- Press on the “Enable” or “Disable” button.
+
+## Modifying an Existing Alert
+
+- Select the alert by pressing the radio button to the left of its name.
+- Enter the values you want to change in the “Modify” form.
+  - If you enter a position, you must also enter an uncertainty, and vice versa.
+- Press on the “Modify” button.
+
+## Creating a New Alert
+
+- Enter the values for your new alert in the “Create” form.
+- You must enter all values.
+- Press on the “Create” button.
+
+# Values
+
+- Values do not need to be quoted.
+- Values of α and δ can be given in sexagesimal (e.g., 11:24:35.2) or as decimal degrees *with a d suffix* (e.g., 102.2375d)
+- Values of uncertainty can be given as a decimal number followed by a d suffix for degrees (e.g., 3.4d), an am suffix for arcminutes (eg., 3am), or an as suffix for arc seconds (e.g., 1.8as).
