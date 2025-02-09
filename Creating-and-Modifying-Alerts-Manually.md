@@ -14,6 +14,10 @@ It can sometimes be necessary to create or modify an alert manually. The most co
   - If you enter a position, you must also enter an uncertainty, and vice versa.
 - Press on the “Modify” button.
 
+Note:
+- If you modify an alert position and give an uncertainty that is *worse* than the current position, your modification will be ignored.
+- At the moment, priorities can only be lowered.
+
 ## Creating a New Alert
 
 - Enter the values for your new alert in the “Create” form.
