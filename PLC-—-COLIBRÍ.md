@@ -2,7 +2,7 @@
 
 - https://projets.lam.fr/projects/svom-colibri/wiki/PLC
 
-# Opening and Closing
+# Modes
 
 The relevant flags are these:
 
@@ -10,15 +10,19 @@ The relevant flags are these:
 - requested park = NOT byte 84 of response B
 - requested close = NOT byte 85 of response B
 
-Then:
+We normally leave switch on the PLC in REMOTE mode and use the switch on the telescope cabinet to move to local.
 
-- The telescope
+We then have:
 
-- The telescope can be operated and opened without restriction by the PLC if:
-  - rawmode = AUTO
-- The telescope can be operated but must close if:
-  - rawmode = AUTO_PARK AND NOT requested park AND NOT requested close
-- The telescope cannot be operated if:
-  - rawmode = AUTO_PARK AND (requested park OR requested close)
-
-- rawmode = AUTO_PARK and requested park not set
+- rawmode = WAIT_AUTO
+  - The telescope is in local mode or off.
+- rawmode = WAIT_ACK
+  - The PLC is waiting for an local acknowledgement (i.e., pressing the button outside the doors).
+- rawmode = AUTO
+  - The telescope can be operated and opened without restriction by the PLC.
+- rawmode = AUTO_PARK AND NOT requested park AND NOT requested close
+  - The telescope can be operated, but it must close within two minutes. At the end of this, the PLC will close and park using the hardware controls.
+- rawmode = AUTO_PARK AND (requested park OR requested close)
+  - The telescope cannot be operated. It has been parked and closed using the hardware controls.
+- rawmode = AUTO_INTRUSION
+  - The intrusion system has been triggered. This generates an emergency stop that needs to be cleared locally.
