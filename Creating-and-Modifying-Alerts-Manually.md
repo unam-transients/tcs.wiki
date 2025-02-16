@@ -31,3 +31,4 @@ Note:
 - Values of α and δ can be given in sexagesimal (e.g., 11:24:35.2) or as decimal degrees *with a d suffix* (e.g., 102.2375d)
 - Values of uncertainty can be given as a decimal number *with a d suffix* for degrees (e.g., 3.4d), *with an am suffix* for arcminutes (eg., 3am), or *with an as suffix* for arc seconds (e.g., 1.8as).
 - Values for maximum ages can be given as a decimal number *with a d suffix* for days (e.g., 3d), *with an h suffix* for hours (eg., 48h), or *with an m suffix* for minutes (e.g., 360m).
+- In the list of filters, individual filters are separated by “/”. Thus, “gri” means observe in the very wide <i>gri</i> filter and “g/r/i” means observe in each of the <i>g</i>, <i>r</i>, and <i>i</i> filter.
