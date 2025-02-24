@@ -1,6 +1,6 @@
 # COATLI
 
-- Use *w*.
+- Use *r*.
 
 # COLIBRÍ
 
