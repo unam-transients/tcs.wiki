@@ -6,7 +6,7 @@ Alerts come from four sources:
 
 2. The SVOM server of TCS has a connection to the SVOM FSC VOEvent server. It receives VOEvent notices for ECL, MXT, and VT.
 
-3. Alerts can be manually created using the form on the alerts page in the web interface.
+3. Alerts can be manually created using the form on the alerts page in the web interface. See [[Creating and Modifying Alerts Manually]].
 
 4. Alerts can be manually created by directly writing files in /usr/local/var/tcs/alerts. This is unusual.
 
