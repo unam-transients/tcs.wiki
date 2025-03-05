@@ -35,6 +35,9 @@ The alert properties are determined by merging information in all of the notices
 - Whether the alert is preliminary or not. Preliminary alerts are those whose contributing notices are all preliminary (e.g., svomeclairspreliminary, svomgrmpreliminary, and lvcpreliminary). If any contributing notice is not preliminary, the alert is not preliminary. The idea here is to allow the telescope to start observing a preliminary alert immediately, but to stop after a short time if another notice does not confirm the alert.
 - Whether the alert is enabled or not.
 
+
+Some of these properties can be changed manually.  See [[Creating and Modifying Alerts Manually]].
+
 # Alert Priorities Levels
 
 Alert priority levels run from 0 to 10, with priority level 0 being the highest priority and priority level 10 being the lowest priority. The priority can be determined in one of two ways:
