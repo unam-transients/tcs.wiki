@@ -31,7 +31,7 @@ The alert properties are determined by merging information in all of the notices
 - The event time.
 - The position and uncertainty. For this, the position with the smallest associated uncertainty is used. This allows, for example, a position from a Swift/XRT notice to take precedence over a position from a Swift/BAT notice.
 - Priority. This is determined using a complex algorithm described below.
-- The filters to be used to observe the target.
+- The filters to be used to observe the target. See [[Alert Filters]].
 - Whether the alert is preliminary or not. Preliminary alerts are those whose contributing notices are all preliminary (e.g., svomeclairspreliminary, svomgrmpreliminary, and lvcpreliminary). If any contributing notice is not preliminary, the alert is not preliminary. The idea here is to allow the telescope to start observing a preliminary alert immediately, but to stop after a short time if another notice does not confirm the alert.
 - Whether the alert is enabled or not.
 
@@ -41,7 +41,7 @@ Alert priority levels run from 0 to 10, with priority level 0 being the highest 
 
 - If a fixed priority is set for an alert, the last fixed priority is used. Fixed priorities are set using the web interface.
 
-- If no fixed priority has been set, the priority is determined using information from the notices. See Alert Priorities.
+- If no fixed priority has been set, the priority is determined using information from the notices. See [[Alert Priorities]].
 
 # Selectable and Unselectable Alerts
 
