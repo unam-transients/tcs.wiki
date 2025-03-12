@@ -22,7 +22,7 @@ The default priorities for COLIBRÍ are:
 
 The default priorities for DDOTI are:
 - 2 = multi-messenger
-- 4 = LVC
+- 4 = LVC with a NS
 - 5 = Fermi/LAT
 - 6 = SGRB
 - 7 = SVOM/ECL, SVOM/MXT, or SVOM/VT
