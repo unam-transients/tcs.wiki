@@ -27,4 +27,4 @@ The default priorities for DDOTI are:
 - 6 = SGRB
 - 7 = SVOM/ECL, SVOM/MXT, or SVOM/VT
 - 8 = Swift
-- 10 = others
+- 10 = others (Long Fermi GRBs and IceCube neutrinos)
