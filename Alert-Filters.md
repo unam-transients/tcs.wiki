@@ -13,7 +13,7 @@
 
 - Use *i* if the target has not yet been detected in *g*, *r*, *V*, *B*, or by UVOT.
 - Use *r* if the target has been detected in *g*, *r*, *V*, *B*, or by UVOT.
-- If the target is bright (AB < 19 for short observations or AB < 20 for long ones), consider *g*/*r*/*I*.
+- If the target is bright (AB < 19 for short observations or AB < 20 for long ones), consider *g*/*r*/*i*.
 
 ## Only Red Channel Working:
 
