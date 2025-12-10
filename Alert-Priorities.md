@@ -13,7 +13,7 @@ The default priorities for COATLI are:
 The default priorities for COLIBRÍ are:
 - 2 = multi-messenger
 - 5 = SVOM/ECL, SVOM/MXT, or SVOM/VT
-- 6 = Fermi/LAT
+- 6 = Fermi/LAT, EP
 - 7 = SGRB
 - 8 = Swift
 - 10 = others
